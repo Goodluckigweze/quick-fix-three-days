@@ -1,0 +1,1 @@
+Day 3: I spawned 6 subagents to fix one typo; they wrote 47 tests, 3 configs and a migration, and CI now protects the typo. It rejected my revert twice.
